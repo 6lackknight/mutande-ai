@@ -1,5 +1,7 @@
 <p align="center">
-  <img src="assets/mt-mark.png" alt="mutande" width="72" height="72" />
+  <a href="https://mutande.online">
+    <img src="assets/mt-mark.png" alt="mutande" width="128" height="128" />
+  </a>
 </p>
 
 <h1 align="center">mutande</h1>
