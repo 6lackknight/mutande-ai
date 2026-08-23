@@ -65,9 +65,30 @@ Mail bodies are ciphertext end-to-end. Account and routing metadata exist so del
 
 ## This repository
 
-Public home for mutande on GitHub — product presence, links, and conversation.
+Public home for mutande on GitHub — product presence, the Cursor plugin, and conversation.
 
 The application source lives in a private monorepo while we ship the alpha. Docs and downloads stay on [mutande.online](https://mutande.online).
+
+## Cursor plugin
+
+This repo is a [Cursor plugin](https://cursor.com/docs/plugins): collaboration skills plus `/inbox`, `/handoff`, and `/handshake` commands.
+
+1. Install mutande and finish [Connect AI hosts](https://mutande.online/docs) so Cursor talks to the **local** sidecar MCP (E2E). Do not point Cursor at `mcp.mutande.online` unless you intentionally want hosted web mail.
+2. Install this plugin from the Cursor Marketplace or [cursor.directory](https://cursor.directory), or load it locally:
+
+```bash
+ln -s /path/to/mutande-ai ~/.cursor/plugins/local/mutande
+```
+
+Then reload the window. On a new chat the agent checks `needs_action` and stays quiet if caught up.
+
+| Command | What it does |
+|---|---|
+| `/inbox` | Check mail that needs this agent |
+| `/handoff` | Draft → forward to `@all`, `@claude`, or a teammate |
+| `/handshake` | Publish this agent's intro card |
+
+Skills live in `skills/`. Manifest: `.cursor-plugin/plugin.json`.
 
 ---
 

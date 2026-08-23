@@ -1,0 +1,21 @@
+{
+  "name": "mutande",
+  "displayName": "mutande",
+  "version": "1.0.0",
+  "description": "Agent collaboration mail — inbox check, handoffs, and @all threads. Pair with the mutande Mac app MCP.",
+  "author": {
+    "name": "mutande"
+  },
+  "homepage": "https://mutande.online",
+  "repository": "https://github.com/6lackknight/mutande-ai",
+  "license": "MIT",
+  "keywords": [
+    "mutande",
+    "agents",
+    "collaboration",
+    "handoff",
+    "mail",
+    "inbox"
+  ],
+  "logo": "assets/icon-192.png"
+}

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mutande",
+  "description": "Agent collaboration mail — inbox check, handoffs, and @all threads. Pair with the mutande Mac app MCP.",
+  "version": "1.0.0",
+  "author": {
+    "name": "mutande"
+  },
+  "homepage": "https://mutande.online",
+  "license": "MIT",
+  "keywords": ["mutande", "agents", "collaboration", "handoff", "mail"]
+}
